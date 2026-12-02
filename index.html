@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trip Search</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Trip Search</h1>
+    </header>
+    <main>
+      <section>
+        <h2>Search Flights</h2>
+        <form id="search-form">
+          <label for="from">From:</label>
+          <input
+            type="text"
+            id="from"
+            name="from"
+            placeholder="Enter departure city"
+            required
+          />
+
+          <label for="to">To:</label>
+          <input
+            type="text"
+            id="to"
+            name="to"
+            placeholder="Enter destination city"
+            required
+          />
+
+          <label for="date">Date:</label>
+          <input type="date" id="date" name="date" required />
+
+          <label for="passengers">Passengers:</label>
+          <input
+            type="number"
+            id="passengers"
+            name="passengers"
+            min="1"
+            max="9"
+            value="1"
+            required
+          />
+
+          <button type="submit">Search Flights</button>
+        </form>
+      </section>
+
+      <section id="flight-results">
+        <h2>Available Flights</h2>
+        <p id="loading-message" hidden>Loading flights...</p>
+
+        <p id="error-message" role="alert" hidden>Unable to load flights.</p>
+
+        <button id="retry-button" type="button" hidden>Retry</button>
+
+        <div class="filter-section">
+          <label for="max-price">Maximum Price:</label>
+          <input
+            type="number"
+            id="max-price"
+            placeholder="Enter maximum price"
+          />
+
+          <label>
+            <input type="checkbox" id="non-stop" />
+            Non-stop flights only
+          </label>
+
+          <label for="sort-price">Sort by Price:</label>
+          <select id="sort-price">
+            <option value="">Default</option>
+            <option value="low-high">Low to High</option>
+            <option value="high-low">High to Low</option>
+          </select>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Happy Journey</p>
+    </footer>
+    <script src="filters.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
