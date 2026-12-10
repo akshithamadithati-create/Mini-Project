@@ -1,0 +1,167 @@
+
+:root {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: #243247;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-smooth: always;
+
+  --primary: #172b4d;
+  --accent: #087e8b;
+  --accent-hover: #066570;
+  --background: #f5f7fb;
+  --white: #ffffff;
+  --text: #243247;
+  --muted: #718096;
+  --border: #e2e8f0;
+  --danger: #dc3545;
+  --shadow: 0 4px 16px rgba(23, 43, 77, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  background: var(--accent);
+  color: var(--white);
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  background: var(--white);
+  color: var(--text);
+}
+
+input:focus,
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(8, 126, 139, 0.12);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--primary);
+}
+
+p {
+  line-height: 1.6;
+}
+
+.page-container {
+  width: min(1100px, 92%);
+  margin: 40px auto;
+}
+
+.page-title {
+  font-size: clamp(28px, 4vw, 38px);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hotel-card,
+.cart-card,
+.form-card,
+.summary-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.form-card {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.error-message {
+  color: var(--danger);
+  font-size: 13px;
+  margin: 3px 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .hotel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .hotel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-container {
+    margin: 24px auto;
+  }
+
+  .hotel-card,
+  .cart-card,
+  .form-card,
+  .summary-card {
+    padding: 16px;
+  }
+}
