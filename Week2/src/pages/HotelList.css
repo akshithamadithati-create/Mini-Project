@@ -1,0 +1,244 @@
+
+.hotel-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px 70px;
+}
+
+.hotel-heading {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 35px 20px;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  border-radius: 20px;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hotel-heading h1 {
+  font-size: 38px;
+  color: #172554;
+  margin: 12px 0;
+}
+
+.hotel-heading > p:last-child {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.filter-panel {
+  display: flex;
+  align-items: end;
+  gap: 30px;
+  background: #fff;
+  padding: 26px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(30, 64, 175, 0.07);
+  margin-bottom: 38px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.filter-group label {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.filter-group select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 15px;
+  background: #f8fafc;
+  color: #334155;
+}
+
+.filter-group select:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+
+.price-filter input {
+  width: 100%;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+.results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.results-heading h2 {
+  color: #172554;
+  font-size: 24px;
+}
+
+.results-heading span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.hotel-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hotel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.hotel-image-placeholder {
+  height: 190px;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+
+.hotel-image-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.hotel-card:hover .hotel-image-placeholder img {
+  transform: scale(1.05);
+}
+
+.hotel-image-placeholder span {
+  font-size: 55px;
+}
+
+.hotel-card-content {
+  padding: 20px;
+}
+
+.hotel-location {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.hotel-rating {
+  color: #b45309;
+  font-weight: 600;
+}
+
+.hotel-card h3 {
+  color: #172554;
+  font-size: 19px;
+  margin: 16px 0 22px;
+}
+
+.hotel-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.hotel-card-footer p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.hotel-card-footer strong {
+  color: #172554;
+  font-size: 19px;
+}
+
+.details-button,
+.primary-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.details-button:hover,
+.primary-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.empty-results,
+.page-message {
+  text-align: center;
+  padding: 50px 20px;
+  color: #64748b;
+  background: #fff;
+  border-radius: 14px;
+}
+
+@media (max-width: 900px) {
+  .hotel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .hotel-page {
+    padding: 28px 16px 50px;
+  }
+
+  .hotel-heading {
+    padding: 28px 16px;
+  }
+
+  .hotel-heading h1 {
+    font-size: 28px;
+  }
+
+  .filter-panel {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .hotel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .results-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hotel-card-footer {
+    flex-wrap: wrap;
+  }
+}
