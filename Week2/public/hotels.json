@@ -1,0 +1,110 @@
+
+[
+  {
+    "id": 1,
+    "name": "Sea Breeze Resort",
+    "city": "Goa",
+    "pricePerNight": 4500,
+    "rating": 4.3,
+    "amenities": ["WiFi", "Pool", "Beach View"],
+    "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800"
+  },
+  {
+    "id": 2,
+    "name": "Palm Paradise",
+    "city": "Goa",
+    "pricePerNight": 3200,
+    "rating": 4.1,
+    "amenities": ["WiFi", "Restaurant"],
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
+  },
+  {
+    "id": 3,
+    "name": "Mountain View Stay",
+    "city": "Manali",
+    "pricePerNight": 5500,
+    "rating": 4.7,
+    "amenities": ["Mountain View", "WiFi", "Breakfast"],
+    "image": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800"
+  },
+  {
+    "id": 4,
+    "name": "Snow Valley Hotel",
+    "city": "Manali",
+    "pricePerNight": 6500,
+    "rating": 4.5,
+    "amenities": ["WiFi", "Mountain View", "Restaurant"],
+    "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800"
+  },
+  {
+    "id": 5,
+    "name": "City Comfort Inn",
+    "city": "Hyderabad",
+    "pricePerNight": 2800,
+    "rating": 4.0,
+    "amenities": ["WiFi", "Parking"],
+    "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+  },
+  {
+    "id": 6,
+    "name": "Royal Grand Hotel",
+    "city": "Hyderabad",
+    "pricePerNight": 7000,
+    "rating": 4.6,
+    "amenities": ["Pool", "WiFi", "Restaurant"],
+    "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800"
+  },
+  {
+    "id": 7,
+    "name": "Ooty Green Resort",
+    "city": "Ooty",
+    "pricePerNight": 3800,
+    "rating": 4.2,
+    "amenities": ["Garden", "WiFi", "Mountain View"],
+    "image": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800"
+  },
+  {
+    "id": 8,
+    "name": "Hilltop Cottage",
+    "city": "Ooty",
+    "pricePerNight": 5000,
+    "rating": 4.5,
+    "amenities": ["Garden", "Breakfast"],
+    "image": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=800"
+  },
+  {
+    "id": 9,
+    "name": "Budget Stay",
+    "city": "Goa",
+    "pricePerNight": 1500,
+    "amenities": ["WiFi"],
+    "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+  },
+  {
+    "id": 10,
+    "name": "Luxury Beach Hotel",
+    "city": "Goa",
+    "pricePerNight": 12000,
+    "rating": 4.9,
+    "amenities": ["Pool", "Beach View", "Spa"],
+    "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800"
+  },
+  {
+    "id": 11,
+    "name": "Mountain Escape",
+    "city": "Manali",
+    "pricePerNight": 8500,
+    "rating": 4.8,
+    "amenities": ["Mountain View", "Fireplace"],
+    "image": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800"
+  },
+  {
+    "id": 12,
+    "name": "Ooty Heritage Stay",
+    "city": "Ooty",
+    "pricePerNight": 4200,
+    "rating": 4.4,
+    "amenities": ["Garden", "Restaurant", "WiFi"],
+    "image": "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800"
+  }
+]
