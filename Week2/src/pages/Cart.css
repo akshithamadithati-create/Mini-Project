@@ -1,0 +1,300 @@
+
+.cart-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 24px 80px;
+}
+
+.cart-heading {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  border-radius: 20px;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.cart-heading h1 {
+  font-size: 36px;
+  margin: 10px 0;
+  color: #172554;
+}
+
+.cart-heading > p:last-child {
+  color: #64748b;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-card {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 22px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  transition: box-shadow 0.2s;
+}
+
+.cart-card:hover {
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+}
+
+.cart-hotel-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.cart-hotel-details {
+  min-width: 0;
+}
+
+.cart-hotel-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cart-city {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.cart-hotel-top h2 {
+  color: #172554;
+  font-size: 21px;
+  margin: 8px 0;
+}
+
+.remove-button {
+  align-self: flex-start;
+  border: none;
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.remove-button:hover {
+  background: #fecaca;
+}
+
+.cart-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e40af;
+}
+
+.cart-price span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.night-control {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.night-control label {
+  color: #475569;
+  font-size: 14px;
+}
+
+.night-control input {
+  width: 75px;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #f8fafc;
+}
+
+.item-subtotal {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 14px;
+  color: #475569;
+}
+
+.item-subtotal strong {
+  color: #172554;
+}
+
+.cart-summary {
+  position: sticky;
+  top: 24px;
+  background: linear-gradient(180deg, #fff, #f8fbff);
+  border: 1px solid #bfdbfe;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 25px rgba(30, 64, 175, 0.08);
+}
+
+.cart-summary h2 {
+  color: #172554;
+  font-size: 21px;
+  margin: 0 0 25px;
+}
+
+.summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #64748b;
+}
+
+.summary-divider {
+  border-top: 1px solid #dbeafe;
+  margin: 20px 0;
+}
+
+.summary-total {
+  color: #172554;
+  font-size: 16px;
+  align-items: center;
+}
+
+.summary-total strong {
+  font-size: 22px;
+}
+
+.summary-note {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.primary-button {
+  width: 100%;
+  padding: 13px 16px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.primary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.continue-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.continue-button:hover {
+  background: #dbeafe;
+}
+
+.empty-cart {
+  max-width: 500px;
+  margin: 70px auto;
+  padding: 50px 25px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #bfdbfe;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(30, 64, 175, 0.06);
+}
+
+.empty-cart-icon {
+  font-size: 48px;
+}
+
+.empty-cart h1 {
+  color: #172554;
+}
+
+.empty-cart p,
+.cart-message {
+  color: #64748b;
+}
+
+.empty-cart .primary-button {
+  max-width: 220px;
+  margin-top: 18px;
+}
+
+@media (max-width: 850px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 550px) {
+  .cart-page {
+    padding: 30px 15px 50px;
+  }
+
+  .cart-heading {
+    padding: 25px 15px;
+  }
+
+  .cart-heading h1 {
+    font-size: 28px;
+  }
+
+  .cart-card {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-hotel-image {
+    height: 190px;
+  }
+
+  .cart-hotel-top h2 {
+    font-size: 18px;
+  }
+
+  .night-control {
+    flex-wrap: wrap;
+  }
+}
