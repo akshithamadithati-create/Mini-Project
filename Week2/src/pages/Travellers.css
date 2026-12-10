@@ -1,0 +1,230 @@
+
+.traveller-page {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 50px 24px 80px;
+}
+
+.traveller-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.traveller-heading h1 {
+  color: #172554;
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.traveller-heading > p:last-child {
+  color: #64748b;
+}
+
+.traveller-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 28px;
+  align-items: start;
+}
+
+.traveller-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.traveller-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+}
+
+.traveller-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 12px;
+}
+
+.traveller-number {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.traveller-card-heading h2 {
+  color: #172554;
+  font-size: 20px;
+  margin: 7px 0 0;
+}
+
+.traveller-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 19px;
+}
+
+.traveller-field:last-child {
+  margin-bottom: 0;
+}
+
+.traveller-field label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.traveller-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #172554;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.traveller-field input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.traveller-field input[aria-invalid="true"] {
+  border-color: #dc2626;
+}
+
+.field-error {
+  color: #dc2626;
+  font-size: 12px;
+  margin: 0;
+}
+
+.remove-traveller {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.add-traveller-button {
+  width: 100%;
+  padding: 13px;
+  color: #2563eb;
+  background: #eff6ff;
+  border: 1px dashed #93c5fd;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-traveller-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.traveller-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.back-button,
+.continue-button {
+  padding: 13px 18px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.back-button {
+  background: #fff;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.continue-button {
+  flex: 1;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  transition: background 0.2s;
+}
+
+.continue-button:hover {
+  background: #1d4ed8;
+}
+
+.traveller-info {
+  padding: 26px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+}
+
+.info-icon {
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.traveller-info h2 {
+  color: #172554;
+  font-size: 20px;
+}
+
+.traveller-info p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.info-divider {
+  border-top: 1px solid #bfdbfe;
+  margin: 20px 0;
+}
+
+.traveller-info .traveller-limit {
+  color: #1d4ed8;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+@media (max-width: 800px) {
+  .traveller-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .traveller-page {
+    padding: 30px 15px 50px;
+  }
+
+  .traveller-heading h1 {
+    font-size: 28px;
+  }
+
+  .traveller-card {
+    padding: 18px;
+  }
+
+  .traveller-actions {
+    flex-direction: column;
+  }
+
+  .back-button,
+  .continue-button {
+    width: 100%;
+  }
+}
