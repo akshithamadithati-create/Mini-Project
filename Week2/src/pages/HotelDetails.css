@@ -1,0 +1,165 @@
+
+.details-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 24px;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 22px;
+}
+
+.details-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.details-image {
+  width: 100%;
+  max-width: 850px;
+  height: 480px;
+  overflow: hidden;
+  background: #e2e8f0;
+  margin: 0 auto;
+  border-radius: 16px;
+}
+
+.details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.details-content {
+  padding: 32px;
+}
+
+.details-location {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.details-content h1 {
+  color: #172554;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.details-rating {
+  color: #b45309;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.details-price {
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.details-price strong {
+  color: #172554;
+  font-size: 27px;
+}
+
+.details-divider {
+  border-top: 1px solid #e2e8f0;
+  margin: 24px 0;
+}
+
+.details-content h2 {
+  color: #172554;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.details-description {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.amenities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.amenity-item {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.add-cart-button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-cart-button:hover {
+  background: #1d4ed8;
+}
+
+.details-message {
+  text-align: center;
+  padding: 70px 20px;
+  color: #64748b;
+}
+
+.details-message button {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+  .details-page {
+    padding: 24px 16px;
+  }
+
+  .details-image {
+    max-width: 100%;
+    height: 240px;
+    border-radius: 12px;
+  }
+
+  .details-content {
+    padding: 22px;
+  }
+
+  .details-content h1 {
+    font-size: 25px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .details-image {
+    height: 200px;
+  }
+}
